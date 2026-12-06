@@ -1,4 +1,4 @@
-package com.sspdev.highlevel;
+package com.sspdev.multithreading;
 
 import java.util.concurrent.BrokenBarrierException;
 

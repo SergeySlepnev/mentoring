@@ -1,2 +1,2 @@
-rootProject.name = "multithreading"
+rootProject.name = "mentoring"
 
