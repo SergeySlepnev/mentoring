@@ -1,5 +1,13 @@
 package com.sspdev.patterns.behavioral.memento;
 
+/**
+ * Реализация паттерна "Хранитель" (Memento).
+ * Суть примера — текущее состояние игровой сессии {@link GameSession} (уровень, здоровье, локация и инвентарь)
+ * сохраняется в виде неизменяемого состояния {@link GameSave} через метод {@link GameSession#save()} и передается
+ * на хранение в менеджер слотов {@link SaveManager}. После поражения персонажа игра загружает нужный снимок
+ * по имени слота и полностью восстанавливает прежний прогресс с помощью {@link GameSession#load(GameSave)}.
+ */
+
 public class MementoRunner {
 
     public static void main(String[] args) throws InterruptedException {

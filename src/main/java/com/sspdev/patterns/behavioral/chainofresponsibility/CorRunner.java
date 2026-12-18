@@ -1,5 +1,13 @@
 package com.sspdev.patterns.behavioral.chainofresponsibility;
 
+/**
+ * Реализация паттерна "Цепочка ответственности" (Chain of responsibility)
+ * в виде цепочки вызовов фильтров, проверяющих последовательно условия:
+ * - переданный IP не состоит в чёрном списке;
+ * - пользователь, выполняющий запрос, авторизован;
+ * - пользователь обладает правами администратора.
+ */
+
 public class CorRunner {
 
     public static void main(String[] args) {

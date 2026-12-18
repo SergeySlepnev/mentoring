@@ -1,5 +1,13 @@
 package com.sspdev.patterns.structural.flyweight;
 
+/**
+ * Реализация паттерна "Легковес" (Flyweight).
+ * Суть примера — экономия оперативной памяти при отрисовке леса за счёт разделения состояния
+ * объектов. Тяжёлые общие данные (название, цвет, текстура) вынесены в переиспользуемый класс
+ * {@link TreeType} и кешируются в {@link TreeFactory#getTreeType(String, String, String)},
+ * а лёгкие объекты {@link Tree} хранят только уникальные координаты и ссылку на общий тип.
+ */
+
 public class FlyweightRunner {
 
     public static void main(String[] args) {

@@ -9,6 +9,4 @@ public class ComputerDirector {
         builder.buildStorage();
         builder.buildHasWiFi();
     }
-
-
 }

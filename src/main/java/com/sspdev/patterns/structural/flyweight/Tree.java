@@ -2,9 +2,9 @@ package com.sspdev.patterns.structural.flyweight;
 
 public class Tree {
 
-    private int x;
-    private int y;
-    private TreeType type;
+    private final int x;
+    private final int y;
+    private final TreeType type;
 
     public Tree(int x, int y, TreeType type) {
         this.x = x;

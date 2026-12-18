@@ -6,10 +6,10 @@ import java.util.List;
 
 public class GameSession {
 
+    private final List<String> inventory = new ArrayList<>();
     private int level;
     private int health;
     private String location;
-    private final List<String> inventory = new ArrayList<>();
 
     public GameSession(int level, int health, String location) {
         this.level = level;

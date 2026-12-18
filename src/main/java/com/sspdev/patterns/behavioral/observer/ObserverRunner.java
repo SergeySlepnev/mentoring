@@ -1,5 +1,11 @@
 package com.sspdev.patterns.behavioral.observer;
 
+/**
+ * Реализация паттерна "Наблюдатель" (Observer).
+ * Суть примера — моделирование работы новостного канала ({@link NewsChannel}), который оповещает
+ * своих подписчиков ({@link Subscriber}) о выходе свежих новостей.
+ */
+
 public class ObserverRunner {
 
     public static void main(String[] args) {

@@ -1,5 +1,12 @@
 package com.sspdev.patterns.structural.composite;
 
+/**
+ * Реализация паттерна "Компоновщик" (Composite).
+ * Суть примера — однотипная работа как с отдельными товарами ({@link Product}), так и с целыми
+ * коробками ({@link Box}) через общий интерфейс {@link OrderItem}. Вызов {@link Box#getPrice()}
+ * рекурсивно суммирует стоимость всех вложенных элементов.
+ */
+
 public class CompositeRunner {
 
     public static void main(String[] args) {

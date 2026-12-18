@@ -7,7 +7,6 @@ public class ChatRoom implements ChatMediator {
 
     private final List<User> chatUsers = new ArrayList<>();
 
-
     @Override
     public void sengMessage(String message, User sender) {
         for (User chatUser : chatUsers) {

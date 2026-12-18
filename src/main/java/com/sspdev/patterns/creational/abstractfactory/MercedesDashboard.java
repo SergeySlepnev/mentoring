@@ -1,4 +1,4 @@
-package com.sspdev.patterns.creational.abstactfactory;
+package com.sspdev.patterns.creational.abstractfactory;
 
 public class MercedesDashboard implements Dashboard {
 

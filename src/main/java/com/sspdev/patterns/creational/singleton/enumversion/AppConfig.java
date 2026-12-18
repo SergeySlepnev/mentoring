@@ -1,4 +1,4 @@
-package com.sspdev.patterns.creational.singletone.enumversion;
+package com.sspdev.patterns.creational.singleton.enumversion;
 
 public enum AppConfig {
     INSTANCE;
